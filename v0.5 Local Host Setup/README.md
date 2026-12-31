@@ -1,6 +1,6 @@
 ## Setup Steps Needed to begin the Simulation
 > [!NOTE]
-> These steps install GNS3 **natively on Arch/CachyOS** using KVM/QEMU and Docker, eliminating the need for a separate GNS3 VM.
+> These steps install GNS3 **natively on Arch/CachyOS** using KVM/QEMU and Docker, eliminating the need for a separate GNS3 VM. If you are on a Windows or MacOS (x86) system, you can download the official GNS3 virtual machine which is just a Ubuntu vm with all the prerequisites downloaded and ready to use, however confirm your system can run virtualization and nested virtualization 
 
 ### 1. Verify Hardware Virtualization (AMD-V)
 Confirm KVM is active in the kernel:
