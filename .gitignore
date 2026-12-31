@@ -1,0 +1,12 @@
+# Virtual machine disks & ISOs
+*.qcow2
+*.vmdk
+*.vdi
+*.img
+*.iso
+
+# GNS3 archives & temp files
+*.gns3project
+project-files/
+*.tmp
+*.log
