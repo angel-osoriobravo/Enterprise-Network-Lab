@@ -1,4 +1,7 @@
-**Setup Steps Needed to begin the Simulation** 
+## Setup Steps Needed to begin the Simulation
+Verify KVM is active in your kernal
+
+* lsmod | grep kvm
 
 ## Host OS Specs
 * **OS:** CachyOS (Arch-based Linux, x86_64)
